@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #101827;
+  color: white;
+  text-align: center;
+}
+
+header {
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #243b55, #141e30);
+}
+
+h1 {
+  font-size: 38px;
+  color: #60a5fa;
+  margin-bottom: 15px;
+}
+
+section {
+  padding: 35px 20px;
+}
+
+h2 {
+  color: #60a5fa;
+  margin-bottom: 15px;
+}
+
+p {
+  line-height: 1.8;
+  color: #ddd;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 400px;
+  border-radius: 12px;
+}
+
+footer {
+  padding: 20px;
+  background: #080e19;
+  color: #aaa;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Hello, I'm Magathi!</h1>
+  <p>Web Development Student | Future Developer</p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <p>I am passionate about technology,
+  web development and learning new skills.</p>
+</section>
+
+<section>
+  <h2>My Skills</h2>
+  <div class="card">HTML</div>
+  <div class="card">CSS</div>
+  <div class="card">JavaScript</div>
+</section>
+
+<section>
+  <h2>My Projects</h2>
+  <div class="card">
+    <h3>My First Portfolio</h3>
+    <p>My personal web development project.</p>
+  </div>
+</section>
+
+<section>
+  <h2>My Goal</h2>
+  <p>To become a skilled Web Developer!</p>
+</section>
+
+<footer>
+  © 2026 Magathi | My Portfolio
+</footer>
+
+</body>
+</html>
